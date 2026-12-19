@@ -15,7 +15,7 @@ Bốn app văn phòng cho Windows 10 hoặc 11 (64-bit):
 
 ## Cập nhật
 
-Khi có bản mới, app tự báo lúc mở (hoặc Help › Check for Updates…). Bấm **Update and Restart**: app tải bản mới, kiểm tra mã SHA-256, đóng lại (nhắc lưu bài nếu chưa lưu), cài đè rồi tự mở lại.
+Khi có bản mới, góc phải thanh tiêu đề của app hiện nút xanh **Update** (giao diện tiếng Việt: **Cập nhật**). Bấm nút: app tải bản mới (nút hiện phần trăm), kiểm tra mã SHA-256, đóng lại (nhắc lưu bài nếu chưa lưu), cài đè rồi tự mở lại. Không bấm thì app vẫn dùng bình thường, không có hộp thoại nào bật lên. Muốn kiểm tra ngay: Help › Check for Updates….
 
 Mỗi bản phát hành có `cap-nhat.json`, danh sách số bản build, tên và SHA-256 của từng file zip; app đọc file này để biết có bản mới hay không.
 
@@ -25,4 +25,4 @@ Các app dựa trên mã nguồn mở WordCraft, GridCraft, DeckCraft và PdfCra
 
 ---
 
-**English:** Windows installers for W (documents), E (spreadsheets), P (presentations) and PDF. Download a zip from the [latest release](https://github.com/sontungtn/WEP-releases/releases/latest), unpack it and run `cai-dat.cmd`. The apps check this repository's latest release (`cap-nhat.json`) for a newer build and update themselves. Based on ArtCraft's open-source apps (MIT or Apache-2.0); fonts under the SIL Open Font License.
+**English:** Windows installers for W (documents), E (spreadsheets), P (presentations) and PDF. Download a zip from the [latest release](https://github.com/sontungtn/WEP-releases/releases/latest), unpack it and run `cai-dat.cmd`. The apps check this repository's latest release (`cap-nhat.json`) for a newer build; when there is one, a green Update button appears in the title bar, and one click downloads it, closes the app, installs it and opens it again. Based on ArtCraft's open-source apps (MIT or Apache-2.0); fonts under the SIL Open Font License.
