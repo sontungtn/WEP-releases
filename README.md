@@ -1,6 +1,6 @@
-# W, E, P, PDF – bản cài cho Windows
+# Office - PDF
 
-Bốn app văn phòng cho Windows 10 hoặc 11 (64-bit):
+Bốn app văn phòng W, E, P và PDF, bản cài cho Windows 10 hoặc 11 (64-bit):
 
 - **W**: soạn văn bản, mở được tệp Word (.docx, .doc), .rtf, .odt
 - **E**: bảng tính, mở được tệp Excel (.xlsx, .xlsm), .csv
@@ -9,7 +9,7 @@ Bốn app văn phòng cho Windows 10 hoặc 11 (64-bit):
 
 ## Tải và cài
 
-1. Vào [bản phát hành mới nhất](https://github.com/sontungtn/WEP-releases/releases/latest), tải file zip của app cần dùng (`W-windows-x64.zip`, `E-…`, `P-…`, `PDF-…`).
+1. Vào [bản phát hành mới nhất](https://github.com/sontungtn/Office-PDF/releases/latest), tải file zip của app cần dùng (`W-windows-x64.zip`, `E-…`, `P-…`, `PDF-…`).
 2. Giải nén, bấm đúp `cai-dat.cmd`. App được cài cho tài khoản Windows đang dùng, không cần quyền quản trị.
 3. Lần đầu mở, nếu Windows báo "Windows đã bảo vệ máy tính của bạn", bấm "Thông tin thêm" rồi "Vẫn chạy" (app chưa có chữ ký số).
 
@@ -25,4 +25,4 @@ Các app dựa trên mã nguồn mở WordCraft, GridCraft, DeckCraft và PdfCra
 
 ---
 
-**English:** Windows installers for W (documents), E (spreadsheets), P (presentations) and PDF. Download a zip from the [latest release](https://github.com/sontungtn/WEP-releases/releases/latest), unpack it and run `cai-dat.cmd`. The apps check this repository's latest release (`cap-nhat.json`) for a newer build; when there is one, a green Update button appears in the title bar, and one click downloads it, closes the app, installs it and opens it again. Based on ArtCraft's open-source apps (MIT or Apache-2.0); fonts under the SIL Open Font License.
+**English:** Office - PDF is a set of four Windows apps: W (documents), E (spreadsheets), P (presentations) and PDF. Download a zip from the [latest release](https://github.com/sontungtn/Office-PDF/releases/latest), unpack it and run `cai-dat.cmd`. The apps check this repository's latest release (`cap-nhat.json`) for a newer build; when there is one, a green Update button appears in the title bar, and one click downloads it, closes the app, installs it and opens it again. Based on ArtCraft's open-source apps (MIT or Apache-2.0); fonts under the SIL Open Font License.
